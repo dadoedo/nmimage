@@ -16,13 +16,13 @@
 ## Installation
 
 ```bash
-npm install -g nmimage
+npm install -g namemyimage
 ```
 
 Or use with `npx`:
 
 ```bash
-npx nmimage ./images
+npx namemyimage ./images
 ```
 
 ## Usage
@@ -121,5 +121,6 @@ Apache-2.0
 
 ## Links
 
+- [npm Package](https://www.npmjs.com/package/namemyimage)
 - [GitHub](https://github.com/dadoedo/nmimage)
 - [Issues](https://github.com/dadoedo/nmimage/issues)

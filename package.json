@@ -1,5 +1,5 @@
 {
-  "name": "nmimage",
+  "name": "namemyimage",
   "version": "0.1.0",
   "description": "AI-powered image renaming tool – generate semantic, human-readable filenames",
   "keywords": [
@@ -28,7 +28,7 @@
   "homepage": "https://github.com/dadoedo/nmimage#readme",
   "type": "module",
   "bin": {
-    "nmimage": "./dist/cli.js"
+    "nmimage": "dist/cli.js"
   },
   "files": [
     "dist",

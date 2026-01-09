@@ -8,7 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [0.1.0] - 2026-01-09
 
 ### Added
-- Initial release of nmimage CLI tool
+- Initial release of namemyimage CLI tool (command: `nmimage`)
 - AI-powered image renaming using OpenAI, OpenRouter, and Google Gemini
 - Support for batch processing (single file or directory)
 - Multi-language support (200+ languages via ISO 639-1 codes)
