@@ -1,0 +1,40 @@
+# Source files
+src/
+*.ts
+!*.d.ts
+
+# Config files
+tsconfig.json
+tsup.config.ts
+vitest.config.ts
+
+# Development
+node_modules/
+.git/
+.github/
+.vscode/
+.idea/
+
+# Documentation
+specs.md
+CONTRIBUTING.md
+
+# Tests
+tests/
+*.test.ts
+coverage/
+
+# Examples and test assets
+examples/
+test-images/
+*.webp
+*.jpg
+*.jpeg
+*.png
+*.gif
+
+# Misc
+.DS_Store
+*.log
+.env
+.env.*
