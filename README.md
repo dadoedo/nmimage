@@ -1,5 +1,9 @@
 # nmimage
 
+[![npm version](https://img.shields.io/npm/v/namemyimage.svg)](https://www.npmjs.com/package/namemyimage)
+[![npm downloads](https://img.shields.io/npm/dm/namemyimage.svg)](https://www.npmjs.com/package/namemyimage)
+[![license](https://img.shields.io/npm/l/namemyimage.svg)](https://github.com/dadoedo/nmimage/blob/main/LICENSE)
+
 **AI-powered image renaming tool** – Generate semantic, human-readable filenames automatically.
 
 > One image. One good name. Zero thinking.
