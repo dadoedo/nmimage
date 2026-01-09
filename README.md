@@ -12,8 +12,8 @@
 
 - ✨ AI-powered semantic naming
 - 🔄 Batch processing support
-- 🌍 Multi-language output (English, Slovak, Czech)
-- 🎨 Provider-agnostic (OpenAI, OpenRouter)
+- 🌍 Multi-language output
+- 🎨 Provider-agnostic (OpenAI, OpenRouter, Gemini)
 - 🔒 Safe collision handling
 - 🧪 Dry-run mode
 
